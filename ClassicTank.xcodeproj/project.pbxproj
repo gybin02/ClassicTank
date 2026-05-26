@@ -7,135 +7,135 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0338C6738CB91D359E4444FD /* playgameNormal.png in Resources */ = {isa = PBXBuildFile; fileRef = 6CFF38D7AAF839DDEF426D8E /* playgameNormal.png */; };
-		0BF10D889A24A7E9479917AF /* Black.png in Resources */ = {isa = PBXBuildFile; fileRef = 948D25B6021C845734A06EBC /* Black.png */; };
-		0DFF1579040B02B8FF1402E1 /* tbonushit.wav in Resources */ = {isa = PBXBuildFile; fileRef = C73ED2543F9C3A97A6F94A94 /* tbonushit.wav */; };
-		0ECA945A3D76C80CAEB08FF1 /* shieldhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = E8F6796FB0E198080FE7BE9B /* shieldhit.wav */; };
-		166162C0245F8E53126BBFB0 /* Round3.json in Resources */ = {isa = PBXBuildFile; fileRef = 4B0CD180FCB10EAF488C28D9 /* Round3.json */; };
-		19669AA23CCFED6A13BBC6D3 /* Round8.json in Resources */ = {isa = PBXBuildFile; fileRef = 630DF9D64DABF2393E8BED33 /* Round8.json */; };
-		1B2FE3DCB28D24F7D5B8E328 /* levelstarting.wav in Resources */ = {isa = PBXBuildFile; fileRef = C982931DCBCC58DF49549FBC /* levelstarting.wav */; };
-		1E048B9A9A42EEF3383B9EF3 /* eexplosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = 13459A941D539215B8E5E2DE /* eexplosion.wav */; };
-		1F6F4A796FA6F01FF0B44631 /* Round1.json in Resources */ = {isa = PBXBuildFile; fileRef = 2DD05BAFC8B1E0E414CB4F9A /* Round1.json */; };
-		1FAEF4CA4D680AA8E78DAFB6 /* landform.png in Resources */ = {isa = PBXBuildFile; fileRef = 26B4C5D11E32D3C8B7349DC5 /* landform.png */; };
-		21D201DD26F8F562C3BB3B4B /* Round20.json in Resources */ = {isa = PBXBuildFile; fileRef = E0C6C578D35C51172E608ABE /* Round20.json */; };
-		228142C2CA93841B396060E4 /* moving.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4E19382773FF51DD60C2AF93 /* moving.wav */; };
-		25AF451854E336F0048FD057 /* gameover.wav in Resources */ = {isa = PBXBuildFile; fileRef = D5AFE4F56F9232B39BF61289 /* gameover.wav */; };
-		26E23F6D50987219DC0FE03F /* btn_back_press.png in Resources */ = {isa = PBXBuildFile; fileRef = D6BEA5E6614366658EE3E368 /* btn_back_press.png */; };
-		32B832CD0592FFAD6F0FB256 /* Round16.json in Resources */ = {isa = PBXBuildFile; fileRef = E78EDC93B88E460B1C915061 /* Round16.json */; };
-		3786E1475D1B5DA2073CF76C /* Round11.json in Resources */ = {isa = PBXBuildFile; fileRef = 26EDF1F59DDC8D0182292DD0 /* Round11.json */; };
+		061222A44331F2EF6586D7BC /* Round8.json in Resources */ = {isa = PBXBuildFile; fileRef = 86645778359826CD999B87A0 /* Round8.json */; };
+		0F3941C0F799A0038AAB0BD6 /* blast.plist in Resources */ = {isa = PBXBuildFile; fileRef = E550B045FCBC615F6D342140 /* blast.plist */; };
+		105142924416745674D67B92 /* tbonushit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 307C9D7B749FDD900F8FBEE6 /* tbonushit.wav */; };
+		14BD104FB7BF841745973446 /* nmoving.wav in Resources */ = {isa = PBXBuildFile; fileRef = BF81D77E22B6921344BCA87E /* nmoving.wav */; };
+		1871ED17E2E1A1B832B8D34E /* tank.png in Resources */ = {isa = PBXBuildFile; fileRef = F3FE74EBBA5D85B4278FC362 /* tank.png */; };
+		1BEE63D1ACCF6CAD86F187C3 /* Round15.json in Resources */ = {isa = PBXBuildFile; fileRef = 63F718D688AD7DB4914EBB63 /* Round15.json */; };
+		1D6249346C3ADC14C77E7AED /* eexplosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = 07A47A3E46E347DB38FC5639 /* eexplosion.wav */; };
+		1DB9FAC73A76F592AE0A034B /* Black.png in Resources */ = {isa = PBXBuildFile; fileRef = 0428D759F79B6D6793A9D8AE /* Black.png */; };
+		23DC5578AF9480457E7C287D /* Round14.json in Resources */ = {isa = PBXBuildFile; fileRef = AABC10BE375C82977AB0B1E3 /* Round14.json */; };
+		2606C1AD2958091DCFB3979B /* gameover.wav in Resources */ = {isa = PBXBuildFile; fileRef = 543F4B9DD63815CCBFC972C3 /* gameover.wav */; };
+		2F3215A6261395957BF1341D /* Round7.json in Resources */ = {isa = PBXBuildFile; fileRef = 900881EF54A1A58CF16CCC79 /* Round7.json */; };
+		3461241693BFAACF10214EA5 /* shoot.wav in Resources */ = {isa = PBXBuildFile; fileRef = 7E61AF62535B1A892DE2BFEA /* shoot.wav */; };
+		36DF449E9140ABFA926C3368 /* blast.png in Resources */ = {isa = PBXBuildFile; fileRef = FE50245F5D8B09E6E95030AB /* blast.png */; };
 		38CCCFF1191C246EC6AFD2C5 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D017D565877DC41055CAF79 /* GameScene.swift */; };
-		3A537A0718D38CA1DE11D6E4 /* Round15.json in Resources */ = {isa = PBXBuildFile; fileRef = 0C2A667428E3A2B430997B28 /* Round15.json */; };
-		3D701C09C6BF4955E63B0027 /* item.plist in Resources */ = {isa = PBXBuildFile; fileRef = B5B9DC29FF4A3711C5A071CB /* item.plist */; };
-		447F9247922FB3D843186743 /* fexplosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = A7ECF9EBF34392818F145885 /* fexplosion.wav */; };
-		4D5BC2B3A288B55A090E0C27 /* Round14.json in Resources */ = {isa = PBXBuildFile; fileRef = 6B7B25FF2313BF8D25AAEA22 /* Round14.json */; };
-		4F56A0F454D16BC36CE5C355 /* Round12.json in Resources */ = {isa = PBXBuildFile; fileRef = A7ECEE547C6005D9D2F4271D /* Round12.json */; };
+		44EAADFDB11EB56088AB0CCD /* Round1.json in Resources */ = {isa = PBXBuildFile; fileRef = 18ECF119019EDA1406EFB833 /* Round1.json */; };
+		49236D17D936AF3ED61E76A0 /* fexplosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = 856901A981A607F072A57C3A /* fexplosion.wav */; };
+		4DE6770B45C41FB04848F878 /* Round4.json in Resources */ = {isa = PBXBuildFile; fileRef = 13D790629B46C1423004C530 /* Round4.json */; };
+		52A2BC76D87F11F9A53D6914 /* ice.wav in Resources */ = {isa = PBXBuildFile; fileRef = B0E0D205B35783C287685E4C /* ice.wav */; };
+		52F2D43186CDD9136ED508FB /* Round5.json in Resources */ = {isa = PBXBuildFile; fileRef = 9BD6462EF47050170B43471B /* Round5.json */; };
 		5710CAEC5B4A7F8E36E3374E /* GameMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6963F6A782AD8F3B681A944F /* GameMap.swift */; };
-		580F32695DAF301148D92678 /* Round20_true.json in Resources */ = {isa = PBXBuildFile; fileRef = 80638AA091AFB849932DD93D /* Round20_true.json */; };
 		5A403C89A66F40B2266268E3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46940C64FB24D31AB6466824 /* AppDelegate.swift */; };
+		5F5D3A11249B2870BDCD1D75 /* item.png in Resources */ = {isa = PBXBuildFile; fileRef = 43236EDE02B67D7A71885516 /* item.png */; };
+		60121D505AC34FE7BAF3CD67 /* Round3.json in Resources */ = {isa = PBXBuildFile; fileRef = 4A9ED856C2013921120F3B75 /* Round3.json */; };
+		6200DFA47C641E699563E9B8 /* Round16.json in Resources */ = {isa = PBXBuildFile; fileRef = 71B4960777FDA7C3C8289199 /* Round16.json */; };
 		62B903E36C85AE6C6A7DE2B5 /* PlayerTankNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110362CE280B577E24722837 /* PlayerTankNode.swift */; };
-		64A886571943D712DFF9A1FA /* tank.png in Resources */ = {isa = PBXBuildFile; fileRef = B16488974FEA7BD5678DDDE4 /* tank.png */; };
+		62C1F6A4250CA3C83F038D98 /* item.plist in Resources */ = {isa = PBXBuildFile; fileRef = 0559AF2B1DF74E413C3BCCA4 /* item.plist */; };
+		630BFA89B4DE68B19E9A3C84 /* playgameClose.png in Resources */ = {isa = PBXBuildFile; fileRef = 200CE1121E69E48B3387FA69 /* playgameClose.png */; };
 		665E4EBDE2B5CD3BBA12E1B3 /* TextureAtlasReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A068F0271B807E8AACD14011 /* TextureAtlasReader.swift */; };
-		669B8A1CACB1BA2B48BACD3C /* shoot.wav in Resources */ = {isa = PBXBuildFile; fileRef = 56EE6F324AFCB351A18827C2 /* shoot.wav */; };
-		70208C1183402E4769B461D9 /* tank.plist in Resources */ = {isa = PBXBuildFile; fileRef = C34383D4050DDE62E3B345D5 /* tank.plist */; };
-		7440167FC1E971C406006CC9 /* Round10.json in Resources */ = {isa = PBXBuildFile; fileRef = 3F595553B79859DFF662E13C /* Round10.json */; };
-		77705629FC7C775411B680BD /* bonus.wav in Resources */ = {isa = PBXBuildFile; fileRef = 51930188B606359F7AA66682 /* bonus.wav */; };
-		7DED038BD301909F890EB9A1 /* nmoving.wav in Resources */ = {isa = PBXBuildFile; fileRef = 088C46FEF55D574941184A51 /* nmoving.wav */; };
-		7F2C0C68178F20ABA55087AD /* over.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5B2A19A70B48E10CD1BF9F /* over.png */; };
-		80EEDAAA71B8E6E7EE3C9D12 /* btn_back_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F117AA8AE01AA12312D59A1 /* btn_back_normal.png */; };
-		830EDFD2C96C2A34728591B5 /* steelhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6CA56D42C3CBB5F86C755EDC /* steelhit.wav */; };
-		83291412B465E35A28EF45EA /* Round6.json in Resources */ = {isa = PBXBuildFile; fileRef = F93653EA4F984C54E6E89931 /* Round6.json */; };
-		85567819FC70E19487C5F269 /* blast.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E6B7354A031A9D715B30ECA /* blast.png */; };
-		8ECD21B60E9D53FD665AF1D7 /* Round7.json in Resources */ = {isa = PBXBuildFile; fileRef = 37DACBE5DA81192DB4AE6FAF /* Round7.json */; };
-		97A9E8198A453717C99533B3 /* brickhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = F69828E7833D3AF480365CAE /* brickhit.wav */; };
-		9F7B5671D73799510C8706B5 /* Round13.json in Resources */ = {isa = PBXBuildFile; fileRef = 2AF19E0090F824903DEA8EC0 /* Round13.json */; };
-		A700B3E9DE396064657B66F3 /* Round18.json in Resources */ = {isa = PBXBuildFile; fileRef = 62B9D1D2E87BD0E1AFDD7F8E /* Round18.json */; };
-		A8993F60A2DF61704FAE3FE3 /* blast.plist in Resources */ = {isa = PBXBuildFile; fileRef = 6A4CD9EABE3E41687FB0E1A2 /* blast.plist */; };
+		668D012C5EC59203C169F3E9 /* Roundex_frontfire.json in Resources */ = {isa = PBXBuildFile; fileRef = 5BDBDB9D4A9AD44BB7E8F7F3 /* Roundex_frontfire.json */; };
+		6A99B4DEB594B03F98C2D0CB /* Round13.json in Resources */ = {isa = PBXBuildFile; fileRef = DA905000B132859F9DDC9247 /* Round13.json */; };
+		6DD2CBF3E85228FC536E8245 /* pause.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2F69D11826974A56B99D004C /* pause.wav */; };
+		70079E80AC9C20FBBFC75C7B /* over.png in Resources */ = {isa = PBXBuildFile; fileRef = 4E06AE430559A26423C55403 /* over.png */; };
+		72A152D25D084DB12AAE0C86 /* playgameNormal.png in Resources */ = {isa = PBXBuildFile; fileRef = EFC5D866EB874C5755D07B00 /* playgameNormal.png */; };
+		73CDC40307A8653E024D4A18 /* Round20_true.json in Resources */ = {isa = PBXBuildFile; fileRef = CD8890B7018EE4CA519FEE33 /* Round20_true.json */; };
+		79636467D885E2638EA39550 /* Round17.json in Resources */ = {isa = PBXBuildFile; fileRef = 6F1736F23D7D7FFCBD0CED08 /* Round17.json */; };
+		7E4F38E9C5D959A67EA5D403 /* Round20.json in Resources */ = {isa = PBXBuildFile; fileRef = B48B825AADA1808829C9142A /* Round20.json */; };
+		884A48D55F85941FEE40F46C /* Round12.json in Resources */ = {isa = PBXBuildFile; fileRef = 88CE3372F72B12DF28F40F88 /* Round12.json */; };
+		91F7C9984D15BC7867153DC9 /* bonus.wav in Resources */ = {isa = PBXBuildFile; fileRef = CF692C29F50325FC71C5101A /* bonus.wav */; };
+		94418AC3F94CB98CA633421E /* brickhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2CC46C54FC6B881E17369BD7 /* brickhit.wav */; };
+		95C027E932458EC4B92FCEE3 /* btn_back_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 3F7E618A460511DDF3F65436 /* btn_back_normal.png */; };
+		97449AFC16FB61BC8527EAD6 /* Round2.json in Resources */ = {isa = PBXBuildFile; fileRef = 9BE8A8F40146A2A62883E446 /* Round2.json */; };
+		9A10537438DDC69060CFCD0C /* Round19.json in Resources */ = {isa = PBXBuildFile; fileRef = B7612F3C3BBDAF3EEFCA9132 /* Round19.json */; };
+		9B9EDAF1EE89DBFFC2C56642 /* ScenceStart.png in Resources */ = {isa = PBXBuildFile; fileRef = 97AFA140114D5421ECC3896F /* ScenceStart.png */; };
+		A772E11BB99214FCE5DD2669 /* Round18.json in Resources */ = {isa = PBXBuildFile; fileRef = B8ACC13AD3DC0D3C3FB102E9 /* Round18.json */; };
 		A929A88735B5A35DD8B365E0 /* TankNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF030BB0FF0A5CE6B35FAB5B /* TankNode.swift */; };
 		A9751AC945E848A424E151D2 /* EnemyTankNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51ECA9AD940E1961D3BBF56 /* EnemyTankNode.swift */; };
+		ADE947057E052AD72DCF2F53 /* life.wav in Resources */ = {isa = PBXBuildFile; fileRef = E381B45FCB97E1D3390E9284 /* life.wav */; };
 		AE97EC2A8E156B8DD1C8DCCE /* BulletNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47563A606E76182C8955FC7A /* BulletNode.swift */; };
-		B04919B0C87B2707F1591D7D /* Round2.json in Resources */ = {isa = PBXBuildFile; fileRef = 5CBA93C355EDAF4FF1D544AD /* Round2.json */; };
-		B4025F4ECEE693D670EFA000 /* Round20_round.json in Resources */ = {isa = PBXBuildFile; fileRef = 10ED8094DF8A326B791C8DDB /* Round20_round.json */; };
-		B58C1B394510E1C63B0C070F /* playgameClose.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E8B6CFBFD608A5F1AA917AD /* playgameClose.png */; };
+		B3E9DE81A6BA9475806EB175 /* Round20_ff.json in Resources */ = {isa = PBXBuildFile; fileRef = BCDE47E2580818358E05DA00 /* Round20_ff.json */; };
+		B50B6E011C2FD628AD6B3CBB /* steelhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 3F6279368B14540CA83442E5 /* steelhit.wav */; };
+		B9394402E5D7C58B6389D26B /* Round6.json in Resources */ = {isa = PBXBuildFile; fileRef = B4CF38CC3A457AA8DB8EFACC /* Round6.json */; };
+		BBCF3778559C23D8D82A89DA /* Round9.json in Resources */ = {isa = PBXBuildFile; fileRef = E601F691CB49A42A438ECE0D /* Round9.json */; };
+		BEFD7E42F55461BD78A60E98 /* btn_back_press.png in Resources */ = {isa = PBXBuildFile; fileRef = C9873F69F8E02F0C90BF63C8 /* btn_back_press.png */; };
 		C56084A2E23A5D2A66D72AC6 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57A25853442A391061B41F4 /* GameViewController.swift */; };
-		CB1E70D49BFDD23839BA6478 /* Roundex_frontfire.json in Resources */ = {isa = PBXBuildFile; fileRef = 525EF8163D29F6803199ADC0 /* Roundex_frontfire.json */; };
-		D7612BABE42ADBB2E3B12851 /* Round5.json in Resources */ = {isa = PBXBuildFile; fileRef = 0FA0DE26877EFE0A4C017BE8 /* Round5.json */; };
-		DE8BE2ED9FA93E534A30B4B9 /* Round17.json in Resources */ = {isa = PBXBuildFile; fileRef = EC77ED35D251486613947810 /* Round17.json */; };
-		E0ACB483E851FE883FC59544 /* ice.wav in Resources */ = {isa = PBXBuildFile; fileRef = E5038EC482AC4A9374363433 /* ice.wav */; };
-		E1729C602EF15FAA5825EF5B /* life.wav in Resources */ = {isa = PBXBuildFile; fileRef = B1240ABA1C3DC7154E456144 /* life.wav */; };
-		E1DB545D2147EA0568711E46 /* Round4.json in Resources */ = {isa = PBXBuildFile; fileRef = AE31405ABC6EB0B8A8C54CB3 /* Round4.json */; };
-		E3DEBFC389450F751919E97F /* Round19.json in Resources */ = {isa = PBXBuildFile; fileRef = C7D17F96930086C56BFF9846 /* Round19.json */; };
-		E4F009D8F7443B0BF44357FB /* item.png in Resources */ = {isa = PBXBuildFile; fileRef = 5EA4066320D94C089193D810 /* item.png */; };
-		EBF7A4E78F78FF923E609268 /* pause.wav in Resources */ = {isa = PBXBuildFile; fileRef = F36F24F7000D5511DEC34F43 /* pause.wav */; };
-		F1235D515DB7DE352C4D6E5A /* Round20_ff.json in Resources */ = {isa = PBXBuildFile; fileRef = D5362E6A97A91C739DDB0B5D /* Round20_ff.json */; };
-		F1EF6BACBB331ADCD16A4330 /* ScenceStart.png in Resources */ = {isa = PBXBuildFile; fileRef = 506ADA20886D152630E5CE0D /* ScenceStart.png */; };
-		F62A709C49B563934E1CA8D0 /* Round9.json in Resources */ = {isa = PBXBuildFile; fileRef = FC312D978C462B4FAC425F8F /* Round9.json */; };
+		C579C3ED246930FB73D7F688 /* landform.png in Resources */ = {isa = PBXBuildFile; fileRef = 45F5C7C48A0B452FD5CCEBDD /* landform.png */; };
+		C6FFFD51F23BDAE861C3E3FF /* Round10.json in Resources */ = {isa = PBXBuildFile; fileRef = 58A471B6A1683FDE2C82329B /* Round10.json */; };
+		D028EC1270B8CE29064ECE4C /* tank.plist in Resources */ = {isa = PBXBuildFile; fileRef = B720F866F8B9AB5627F242FC /* tank.plist */; };
+		DC7A638CD3B5DD2614D35A86 /* Round20_round.json in Resources */ = {isa = PBXBuildFile; fileRef = 4F0C558928E1AD2688A61554 /* Round20_round.json */; };
+		EB9B499FDC02C35437D09C88 /* moving.wav in Resources */ = {isa = PBXBuildFile; fileRef = 19DD89D93953AA44F48A7B94 /* moving.wav */; };
+		F2E50D3BA144E30D16E56FC6 /* shieldhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = C412ABDEA41417EB2269C9F6 /* shieldhit.wav */; };
+		FAE00DFF4CA19E70A93CC43C /* levelstarting.wav in Resources */ = {isa = PBXBuildFile; fileRef = 26EABCB668C70EAD23F29166 /* levelstarting.wav */; };
+		FFBB601B72578ECF8B9FFA49 /* Round11.json in Resources */ = {isa = PBXBuildFile; fileRef = E5CBF5FECB373937CFC24417 /* Round11.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		088C46FEF55D574941184A51 /* nmoving.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = nmoving.wav; sourceTree = "<group>"; };
-		0C2A667428E3A2B430997B28 /* Round15.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round15.json; sourceTree = "<group>"; };
-		0FA0DE26877EFE0A4C017BE8 /* Round5.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round5.json; sourceTree = "<group>"; };
-		10ED8094DF8A326B791C8DDB /* Round20_round.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_round.json; sourceTree = "<group>"; };
+		0428D759F79B6D6793A9D8AE /* Black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Black.png; sourceTree = "<group>"; };
+		0559AF2B1DF74E413C3BCCA4 /* item.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = item.plist; sourceTree = "<group>"; };
+		07A47A3E46E347DB38FC5639 /* eexplosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = eexplosion.wav; sourceTree = "<group>"; };
 		110362CE280B577E24722837 /* PlayerTankNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerTankNode.swift; sourceTree = "<group>"; };
-		13459A941D539215B8E5E2DE /* eexplosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = eexplosion.wav; sourceTree = "<group>"; };
-		26B4C5D11E32D3C8B7349DC5 /* landform.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = landform.png; sourceTree = "<group>"; };
-		26EDF1F59DDC8D0182292DD0 /* Round11.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round11.json; sourceTree = "<group>"; };
-		2AF19E0090F824903DEA8EC0 /* Round13.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round13.json; sourceTree = "<group>"; };
-		2DD05BAFC8B1E0E414CB4F9A /* Round1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round1.json; sourceTree = "<group>"; };
-		2E8B6CFBFD608A5F1AA917AD /* playgameClose.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = playgameClose.png; sourceTree = "<group>"; };
-		2F117AA8AE01AA12312D59A1 /* btn_back_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_back_normal.png; sourceTree = "<group>"; };
-		37DACBE5DA81192DB4AE6FAF /* Round7.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round7.json; sourceTree = "<group>"; };
-		3F595553B79859DFF662E13C /* Round10.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round10.json; sourceTree = "<group>"; };
+		13D790629B46C1423004C530 /* Round4.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round4.json; sourceTree = "<group>"; };
+		18ECF119019EDA1406EFB833 /* Round1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round1.json; sourceTree = "<group>"; };
+		19DD89D93953AA44F48A7B94 /* moving.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = moving.wav; sourceTree = "<group>"; };
+		200CE1121E69E48B3387FA69 /* playgameClose.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = playgameClose.png; sourceTree = "<group>"; };
+		26EABCB668C70EAD23F29166 /* levelstarting.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = levelstarting.wav; sourceTree = "<group>"; };
+		2CC46C54FC6B881E17369BD7 /* brickhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = brickhit.wav; sourceTree = "<group>"; };
+		2F69D11826974A56B99D004C /* pause.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pause.wav; sourceTree = "<group>"; };
+		307C9D7B749FDD900F8FBEE6 /* tbonushit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = tbonushit.wav; sourceTree = "<group>"; };
+		3F6279368B14540CA83442E5 /* steelhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = steelhit.wav; sourceTree = "<group>"; };
+		3F7E618A460511DDF3F65436 /* btn_back_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_back_normal.png; sourceTree = "<group>"; };
+		43236EDE02B67D7A71885516 /* item.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = item.png; sourceTree = "<group>"; };
+		45F5C7C48A0B452FD5CCEBDD /* landform.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = landform.png; sourceTree = "<group>"; };
 		46940C64FB24D31AB6466824 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		47563A606E76182C8955FC7A /* BulletNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulletNode.swift; sourceTree = "<group>"; };
-		4B0CD180FCB10EAF488C28D9 /* Round3.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round3.json; sourceTree = "<group>"; };
-		4E19382773FF51DD60C2AF93 /* moving.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = moving.wav; sourceTree = "<group>"; };
-		506ADA20886D152630E5CE0D /* ScenceStart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ScenceStart.png; sourceTree = "<group>"; };
-		51930188B606359F7AA66682 /* bonus.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bonus.wav; sourceTree = "<group>"; };
-		525EF8163D29F6803199ADC0 /* Roundex_frontfire.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Roundex_frontfire.json; sourceTree = "<group>"; };
-		56EE6F324AFCB351A18827C2 /* shoot.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shoot.wav; sourceTree = "<group>"; };
-		5CBA93C355EDAF4FF1D544AD /* Round2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round2.json; sourceTree = "<group>"; };
-		5EA4066320D94C089193D810 /* item.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = item.png; sourceTree = "<group>"; };
-		62B9D1D2E87BD0E1AFDD7F8E /* Round18.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round18.json; sourceTree = "<group>"; };
-		630DF9D64DABF2393E8BED33 /* Round8.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round8.json; sourceTree = "<group>"; };
+		4A9ED856C2013921120F3B75 /* Round3.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round3.json; sourceTree = "<group>"; };
+		4E06AE430559A26423C55403 /* over.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = over.png; sourceTree = "<group>"; };
+		4F0C558928E1AD2688A61554 /* Round20_round.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_round.json; sourceTree = "<group>"; };
+		543F4B9DD63815CCBFC972C3 /* gameover.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = gameover.wav; sourceTree = "<group>"; };
+		58A471B6A1683FDE2C82329B /* Round10.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round10.json; sourceTree = "<group>"; };
+		5BDBDB9D4A9AD44BB7E8F7F3 /* Roundex_frontfire.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Roundex_frontfire.json; sourceTree = "<group>"; };
+		63F718D688AD7DB4914EBB63 /* Round15.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round15.json; sourceTree = "<group>"; };
 		6963F6A782AD8F3B681A944F /* GameMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMap.swift; sourceTree = "<group>"; };
-		6A4CD9EABE3E41687FB0E1A2 /* blast.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = blast.plist; sourceTree = "<group>"; };
-		6B7B25FF2313BF8D25AAEA22 /* Round14.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round14.json; sourceTree = "<group>"; };
-		6CA56D42C3CBB5F86C755EDC /* steelhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = steelhit.wav; sourceTree = "<group>"; };
-		6CFF38D7AAF839DDEF426D8E /* playgameNormal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = playgameNormal.png; sourceTree = "<group>"; };
-		6E6B7354A031A9D715B30ECA /* blast.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = blast.png; sourceTree = "<group>"; };
-		80638AA091AFB849932DD93D /* Round20_true.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_true.json; sourceTree = "<group>"; };
-		8D5B2A19A70B48E10CD1BF9F /* over.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = over.png; sourceTree = "<group>"; };
-		948D25B6021C845734A06EBC /* Black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Black.png; sourceTree = "<group>"; };
+		6F1736F23D7D7FFCBD0CED08 /* Round17.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round17.json; sourceTree = "<group>"; };
+		71B4960777FDA7C3C8289199 /* Round16.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round16.json; sourceTree = "<group>"; };
+		7E61AF62535B1A892DE2BFEA /* shoot.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shoot.wav; sourceTree = "<group>"; };
+		856901A981A607F072A57C3A /* fexplosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = fexplosion.wav; sourceTree = "<group>"; };
+		86645778359826CD999B87A0 /* Round8.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round8.json; sourceTree = "<group>"; };
+		88CE3372F72B12DF28F40F88 /* Round12.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round12.json; sourceTree = "<group>"; };
+		900881EF54A1A58CF16CCC79 /* Round7.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round7.json; sourceTree = "<group>"; };
+		97AFA140114D5421ECC3896F /* ScenceStart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ScenceStart.png; sourceTree = "<group>"; };
+		9BD6462EF47050170B43471B /* Round5.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round5.json; sourceTree = "<group>"; };
+		9BE8A8F40146A2A62883E446 /* Round2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round2.json; sourceTree = "<group>"; };
 		9D017D565877DC41055CAF79 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
 		A001A139FDBBB296A26269AB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A068F0271B807E8AACD14011 /* TextureAtlasReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextureAtlasReader.swift; sourceTree = "<group>"; };
 		A57A25853442A391061B41F4 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
-		A7ECEE547C6005D9D2F4271D /* Round12.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round12.json; sourceTree = "<group>"; };
-		A7ECF9EBF34392818F145885 /* fexplosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = fexplosion.wav; sourceTree = "<group>"; };
-		AE31405ABC6EB0B8A8C54CB3 /* Round4.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round4.json; sourceTree = "<group>"; };
-		B1240ABA1C3DC7154E456144 /* life.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = life.wav; sourceTree = "<group>"; };
-		B16488974FEA7BD5678DDDE4 /* tank.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = tank.png; sourceTree = "<group>"; };
-		B5B9DC29FF4A3711C5A071CB /* item.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = item.plist; sourceTree = "<group>"; };
-		C34383D4050DDE62E3B345D5 /* tank.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = tank.plist; sourceTree = "<group>"; };
+		AABC10BE375C82977AB0B1E3 /* Round14.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round14.json; sourceTree = "<group>"; };
+		B0E0D205B35783C287685E4C /* ice.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ice.wav; sourceTree = "<group>"; };
+		B48B825AADA1808829C9142A /* Round20.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20.json; sourceTree = "<group>"; };
+		B4CF38CC3A457AA8DB8EFACC /* Round6.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round6.json; sourceTree = "<group>"; };
+		B720F866F8B9AB5627F242FC /* tank.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = tank.plist; sourceTree = "<group>"; };
+		B7612F3C3BBDAF3EEFCA9132 /* Round19.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round19.json; sourceTree = "<group>"; };
+		B8ACC13AD3DC0D3C3FB102E9 /* Round18.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round18.json; sourceTree = "<group>"; };
+		BCDE47E2580818358E05DA00 /* Round20_ff.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_ff.json; sourceTree = "<group>"; };
+		BF81D77E22B6921344BCA87E /* nmoving.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = nmoving.wav; sourceTree = "<group>"; };
+		C412ABDEA41417EB2269C9F6 /* shieldhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shieldhit.wav; sourceTree = "<group>"; };
 		C51ECA9AD940E1961D3BBF56 /* EnemyTankNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnemyTankNode.swift; sourceTree = "<group>"; };
-		C73ED2543F9C3A97A6F94A94 /* tbonushit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = tbonushit.wav; sourceTree = "<group>"; };
-		C7D17F96930086C56BFF9846 /* Round19.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round19.json; sourceTree = "<group>"; };
-		C982931DCBCC58DF49549FBC /* levelstarting.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = levelstarting.wav; sourceTree = "<group>"; };
+		C9873F69F8E02F0C90BF63C8 /* btn_back_press.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_back_press.png; sourceTree = "<group>"; };
+		CD8890B7018EE4CA519FEE33 /* Round20_true.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_true.json; sourceTree = "<group>"; };
 		CF030BB0FF0A5CE6B35FAB5B /* TankNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TankNode.swift; sourceTree = "<group>"; };
-		D5362E6A97A91C739DDB0B5D /* Round20_ff.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_ff.json; sourceTree = "<group>"; };
-		D5AFE4F56F9232B39BF61289 /* gameover.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = gameover.wav; sourceTree = "<group>"; };
-		D6BEA5E6614366658EE3E368 /* btn_back_press.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_back_press.png; sourceTree = "<group>"; };
-		E0C6C578D35C51172E608ABE /* Round20.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20.json; sourceTree = "<group>"; };
+		CF692C29F50325FC71C5101A /* bonus.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bonus.wav; sourceTree = "<group>"; };
+		DA905000B132859F9DDC9247 /* Round13.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round13.json; sourceTree = "<group>"; };
 		E301DECE5A65F8D5CA7B07F8 /* ClassicTank.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ClassicTank.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		E5038EC482AC4A9374363433 /* ice.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ice.wav; sourceTree = "<group>"; };
-		E78EDC93B88E460B1C915061 /* Round16.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round16.json; sourceTree = "<group>"; };
-		E8F6796FB0E198080FE7BE9B /* shieldhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shieldhit.wav; sourceTree = "<group>"; };
-		EC77ED35D251486613947810 /* Round17.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round17.json; sourceTree = "<group>"; };
-		F36F24F7000D5511DEC34F43 /* pause.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pause.wav; sourceTree = "<group>"; };
-		F69828E7833D3AF480365CAE /* brickhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = brickhit.wav; sourceTree = "<group>"; };
-		F93653EA4F984C54E6E89931 /* Round6.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round6.json; sourceTree = "<group>"; };
-		FC312D978C462B4FAC425F8F /* Round9.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round9.json; sourceTree = "<group>"; };
+		E381B45FCB97E1D3390E9284 /* life.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = life.wav; sourceTree = "<group>"; };
+		E550B045FCBC615F6D342140 /* blast.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = blast.plist; sourceTree = "<group>"; };
+		E5CBF5FECB373937CFC24417 /* Round11.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round11.json; sourceTree = "<group>"; };
+		E601F691CB49A42A438ECE0D /* Round9.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round9.json; sourceTree = "<group>"; };
+		EFC5D866EB874C5755D07B00 /* playgameNormal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = playgameNormal.png; sourceTree = "<group>"; };
+		F3FE74EBBA5D85B4278FC362 /* tank.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = tank.png; sourceTree = "<group>"; };
+		FE50245F5D8B09E6E95030AB /* blast.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = blast.png; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -143,71 +143,79 @@
 			isa = PBXGroup;
 			children = (
 				46940C64FB24D31AB6466824 /* AppDelegate.swift */,
-				948D25B6021C845734A06EBC /* Black.png */,
-				6A4CD9EABE3E41687FB0E1A2 /* blast.plist */,
-				6E6B7354A031A9D715B30ECA /* blast.png */,
-				51930188B606359F7AA66682 /* bonus.wav */,
-				F69828E7833D3AF480365CAE /* brickhit.wav */,
-				2F117AA8AE01AA12312D59A1 /* btn_back_normal.png */,
-				D6BEA5E6614366658EE3E368 /* btn_back_press.png */,
 				47563A606E76182C8955FC7A /* BulletNode.swift */,
-				13459A941D539215B8E5E2DE /* eexplosion.wav */,
 				C51ECA9AD940E1961D3BBF56 /* EnemyTankNode.swift */,
-				A7ECF9EBF34392818F145885 /* fexplosion.wav */,
 				6963F6A782AD8F3B681A944F /* GameMap.swift */,
-				D5AFE4F56F9232B39BF61289 /* gameover.wav */,
 				9D017D565877DC41055CAF79 /* GameScene.swift */,
 				A57A25853442A391061B41F4 /* GameViewController.swift */,
-				E5038EC482AC4A9374363433 /* ice.wav */,
 				A001A139FDBBB296A26269AB /* Info.plist */,
-				B5B9DC29FF4A3711C5A071CB /* item.plist */,
-				5EA4066320D94C089193D810 /* item.png */,
-				26B4C5D11E32D3C8B7349DC5 /* landform.png */,
-				C982931DCBCC58DF49549FBC /* levelstarting.wav */,
-				B1240ABA1C3DC7154E456144 /* life.wav */,
-				4E19382773FF51DD60C2AF93 /* moving.wav */,
-				088C46FEF55D574941184A51 /* nmoving.wav */,
-				8D5B2A19A70B48E10CD1BF9F /* over.png */,
-				F36F24F7000D5511DEC34F43 /* pause.wav */,
 				110362CE280B577E24722837 /* PlayerTankNode.swift */,
-				2E8B6CFBFD608A5F1AA917AD /* playgameClose.png */,
-				6CFF38D7AAF839DDEF426D8E /* playgameNormal.png */,
-				2DD05BAFC8B1E0E414CB4F9A /* Round1.json */,
-				5CBA93C355EDAF4FF1D544AD /* Round2.json */,
-				4B0CD180FCB10EAF488C28D9 /* Round3.json */,
-				AE31405ABC6EB0B8A8C54CB3 /* Round4.json */,
-				0FA0DE26877EFE0A4C017BE8 /* Round5.json */,
-				F93653EA4F984C54E6E89931 /* Round6.json */,
-				37DACBE5DA81192DB4AE6FAF /* Round7.json */,
-				630DF9D64DABF2393E8BED33 /* Round8.json */,
-				FC312D978C462B4FAC425F8F /* Round9.json */,
-				3F595553B79859DFF662E13C /* Round10.json */,
-				26EDF1F59DDC8D0182292DD0 /* Round11.json */,
-				A7ECEE547C6005D9D2F4271D /* Round12.json */,
-				2AF19E0090F824903DEA8EC0 /* Round13.json */,
-				6B7B25FF2313BF8D25AAEA22 /* Round14.json */,
-				0C2A667428E3A2B430997B28 /* Round15.json */,
-				E78EDC93B88E460B1C915061 /* Round16.json */,
-				EC77ED35D251486613947810 /* Round17.json */,
-				62B9D1D2E87BD0E1AFDD7F8E /* Round18.json */,
-				C7D17F96930086C56BFF9846 /* Round19.json */,
-				D5362E6A97A91C739DDB0B5D /* Round20_ff.json */,
-				10ED8094DF8A326B791C8DDB /* Round20_round.json */,
-				80638AA091AFB849932DD93D /* Round20_true.json */,
-				E0C6C578D35C51172E608ABE /* Round20.json */,
-				525EF8163D29F6803199ADC0 /* Roundex_frontfire.json */,
-				506ADA20886D152630E5CE0D /* ScenceStart.png */,
-				E8F6796FB0E198080FE7BE9B /* shieldhit.wav */,
-				56EE6F324AFCB351A18827C2 /* shoot.wav */,
-				6CA56D42C3CBB5F86C755EDC /* steelhit.wav */,
-				C34383D4050DDE62E3B345D5 /* tank.plist */,
-				B16488974FEA7BD5678DDDE4 /* tank.png */,
 				CF030BB0FF0A5CE6B35FAB5B /* TankNode.swift */,
-				C73ED2543F9C3A97A6F94A94 /* tbonushit.wav */,
 				A068F0271B807E8AACD14011 /* TextureAtlasReader.swift */,
 			);
 			name = Sources;
 			path = ClassicTank/Sources;
+			sourceTree = "<group>";
+		};
+		70C18E385F6E82DB776D7B79 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0428D759F79B6D6793A9D8AE /* Black.png */,
+				E550B045FCBC615F6D342140 /* blast.plist */,
+				FE50245F5D8B09E6E95030AB /* blast.png */,
+				CF692C29F50325FC71C5101A /* bonus.wav */,
+				2CC46C54FC6B881E17369BD7 /* brickhit.wav */,
+				3F7E618A460511DDF3F65436 /* btn_back_normal.png */,
+				C9873F69F8E02F0C90BF63C8 /* btn_back_press.png */,
+				07A47A3E46E347DB38FC5639 /* eexplosion.wav */,
+				856901A981A607F072A57C3A /* fexplosion.wav */,
+				543F4B9DD63815CCBFC972C3 /* gameover.wav */,
+				B0E0D205B35783C287685E4C /* ice.wav */,
+				0559AF2B1DF74E413C3BCCA4 /* item.plist */,
+				43236EDE02B67D7A71885516 /* item.png */,
+				45F5C7C48A0B452FD5CCEBDD /* landform.png */,
+				26EABCB668C70EAD23F29166 /* levelstarting.wav */,
+				E381B45FCB97E1D3390E9284 /* life.wav */,
+				19DD89D93953AA44F48A7B94 /* moving.wav */,
+				BF81D77E22B6921344BCA87E /* nmoving.wav */,
+				4E06AE430559A26423C55403 /* over.png */,
+				2F69D11826974A56B99D004C /* pause.wav */,
+				200CE1121E69E48B3387FA69 /* playgameClose.png */,
+				EFC5D866EB874C5755D07B00 /* playgameNormal.png */,
+				18ECF119019EDA1406EFB833 /* Round1.json */,
+				9BE8A8F40146A2A62883E446 /* Round2.json */,
+				4A9ED856C2013921120F3B75 /* Round3.json */,
+				13D790629B46C1423004C530 /* Round4.json */,
+				9BD6462EF47050170B43471B /* Round5.json */,
+				B4CF38CC3A457AA8DB8EFACC /* Round6.json */,
+				900881EF54A1A58CF16CCC79 /* Round7.json */,
+				86645778359826CD999B87A0 /* Round8.json */,
+				E601F691CB49A42A438ECE0D /* Round9.json */,
+				58A471B6A1683FDE2C82329B /* Round10.json */,
+				E5CBF5FECB373937CFC24417 /* Round11.json */,
+				88CE3372F72B12DF28F40F88 /* Round12.json */,
+				DA905000B132859F9DDC9247 /* Round13.json */,
+				AABC10BE375C82977AB0B1E3 /* Round14.json */,
+				63F718D688AD7DB4914EBB63 /* Round15.json */,
+				71B4960777FDA7C3C8289199 /* Round16.json */,
+				6F1736F23D7D7FFCBD0CED08 /* Round17.json */,
+				B8ACC13AD3DC0D3C3FB102E9 /* Round18.json */,
+				B7612F3C3BBDAF3EEFCA9132 /* Round19.json */,
+				BCDE47E2580818358E05DA00 /* Round20_ff.json */,
+				4F0C558928E1AD2688A61554 /* Round20_round.json */,
+				CD8890B7018EE4CA519FEE33 /* Round20_true.json */,
+				B48B825AADA1808829C9142A /* Round20.json */,
+				5BDBDB9D4A9AD44BB7E8F7F3 /* Roundex_frontfire.json */,
+				97AFA140114D5421ECC3896F /* ScenceStart.png */,
+				C412ABDEA41417EB2269C9F6 /* shieldhit.wav */,
+				7E61AF62535B1A892DE2BFEA /* shoot.wav */,
+				3F6279368B14540CA83442E5 /* steelhit.wav */,
+				B720F866F8B9AB5627F242FC /* tank.plist */,
+				F3FE74EBBA5D85B4278FC362 /* tank.png */,
+				307C9D7B749FDD900F8FBEE6 /* tbonushit.wav */,
+			);
+			name = Resources;
+			path = ClassicTank/Resources;
 			sourceTree = "<group>";
 		};
 		ACBCFB5C20339FAF4EB1B8E7 /* Products */ = {
@@ -221,6 +229,7 @@
 		B6919958B1E7A060FA888037 = {
 			isa = PBXGroup;
 			children = (
+				70C18E385F6E82DB776D7B79 /* Resources */,
 				0A3880C31736B066A064248E /* Sources */,
 				ACBCFB5C20339FAF4EB1B8E7 /* Products */,
 			);
@@ -278,59 +287,59 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0BF10D889A24A7E9479917AF /* Black.png in Resources */,
-				1F6F4A796FA6F01FF0B44631 /* Round1.json in Resources */,
-				7440167FC1E971C406006CC9 /* Round10.json in Resources */,
-				3786E1475D1B5DA2073CF76C /* Round11.json in Resources */,
-				4F56A0F454D16BC36CE5C355 /* Round12.json in Resources */,
-				9F7B5671D73799510C8706B5 /* Round13.json in Resources */,
-				4D5BC2B3A288B55A090E0C27 /* Round14.json in Resources */,
-				3A537A0718D38CA1DE11D6E4 /* Round15.json in Resources */,
-				32B832CD0592FFAD6F0FB256 /* Round16.json in Resources */,
-				DE8BE2ED9FA93E534A30B4B9 /* Round17.json in Resources */,
-				A700B3E9DE396064657B66F3 /* Round18.json in Resources */,
-				E3DEBFC389450F751919E97F /* Round19.json in Resources */,
-				B04919B0C87B2707F1591D7D /* Round2.json in Resources */,
-				21D201DD26F8F562C3BB3B4B /* Round20.json in Resources */,
-				F1235D515DB7DE352C4D6E5A /* Round20_ff.json in Resources */,
-				B4025F4ECEE693D670EFA000 /* Round20_round.json in Resources */,
-				580F32695DAF301148D92678 /* Round20_true.json in Resources */,
-				166162C0245F8E53126BBFB0 /* Round3.json in Resources */,
-				E1DB545D2147EA0568711E46 /* Round4.json in Resources */,
-				D7612BABE42ADBB2E3B12851 /* Round5.json in Resources */,
-				83291412B465E35A28EF45EA /* Round6.json in Resources */,
-				8ECD21B60E9D53FD665AF1D7 /* Round7.json in Resources */,
-				19669AA23CCFED6A13BBC6D3 /* Round8.json in Resources */,
-				F62A709C49B563934E1CA8D0 /* Round9.json in Resources */,
-				CB1E70D49BFDD23839BA6478 /* Roundex_frontfire.json in Resources */,
-				F1EF6BACBB331ADCD16A4330 /* ScenceStart.png in Resources */,
-				A8993F60A2DF61704FAE3FE3 /* blast.plist in Resources */,
-				85567819FC70E19487C5F269 /* blast.png in Resources */,
-				77705629FC7C775411B680BD /* bonus.wav in Resources */,
-				97A9E8198A453717C99533B3 /* brickhit.wav in Resources */,
-				80EEDAAA71B8E6E7EE3C9D12 /* btn_back_normal.png in Resources */,
-				26E23F6D50987219DC0FE03F /* btn_back_press.png in Resources */,
-				1E048B9A9A42EEF3383B9EF3 /* eexplosion.wav in Resources */,
-				447F9247922FB3D843186743 /* fexplosion.wav in Resources */,
-				25AF451854E336F0048FD057 /* gameover.wav in Resources */,
-				E0ACB483E851FE883FC59544 /* ice.wav in Resources */,
-				3D701C09C6BF4955E63B0027 /* item.plist in Resources */,
-				E4F009D8F7443B0BF44357FB /* item.png in Resources */,
-				1FAEF4CA4D680AA8E78DAFB6 /* landform.png in Resources */,
-				1B2FE3DCB28D24F7D5B8E328 /* levelstarting.wav in Resources */,
-				E1729C602EF15FAA5825EF5B /* life.wav in Resources */,
-				228142C2CA93841B396060E4 /* moving.wav in Resources */,
-				7DED038BD301909F890EB9A1 /* nmoving.wav in Resources */,
-				7F2C0C68178F20ABA55087AD /* over.png in Resources */,
-				EBF7A4E78F78FF923E609268 /* pause.wav in Resources */,
-				B58C1B394510E1C63B0C070F /* playgameClose.png in Resources */,
-				0338C6738CB91D359E4444FD /* playgameNormal.png in Resources */,
-				0ECA945A3D76C80CAEB08FF1 /* shieldhit.wav in Resources */,
-				669B8A1CACB1BA2B48BACD3C /* shoot.wav in Resources */,
-				830EDFD2C96C2A34728591B5 /* steelhit.wav in Resources */,
-				70208C1183402E4769B461D9 /* tank.plist in Resources */,
-				64A886571943D712DFF9A1FA /* tank.png in Resources */,
-				0DFF1579040B02B8FF1402E1 /* tbonushit.wav in Resources */,
+				1DB9FAC73A76F592AE0A034B /* Black.png in Resources */,
+				44EAADFDB11EB56088AB0CCD /* Round1.json in Resources */,
+				C6FFFD51F23BDAE861C3E3FF /* Round10.json in Resources */,
+				FFBB601B72578ECF8B9FFA49 /* Round11.json in Resources */,
+				884A48D55F85941FEE40F46C /* Round12.json in Resources */,
+				6A99B4DEB594B03F98C2D0CB /* Round13.json in Resources */,
+				23DC5578AF9480457E7C287D /* Round14.json in Resources */,
+				1BEE63D1ACCF6CAD86F187C3 /* Round15.json in Resources */,
+				6200DFA47C641E699563E9B8 /* Round16.json in Resources */,
+				79636467D885E2638EA39550 /* Round17.json in Resources */,
+				A772E11BB99214FCE5DD2669 /* Round18.json in Resources */,
+				9A10537438DDC69060CFCD0C /* Round19.json in Resources */,
+				97449AFC16FB61BC8527EAD6 /* Round2.json in Resources */,
+				7E4F38E9C5D959A67EA5D403 /* Round20.json in Resources */,
+				B3E9DE81A6BA9475806EB175 /* Round20_ff.json in Resources */,
+				DC7A638CD3B5DD2614D35A86 /* Round20_round.json in Resources */,
+				73CDC40307A8653E024D4A18 /* Round20_true.json in Resources */,
+				60121D505AC34FE7BAF3CD67 /* Round3.json in Resources */,
+				4DE6770B45C41FB04848F878 /* Round4.json in Resources */,
+				52F2D43186CDD9136ED508FB /* Round5.json in Resources */,
+				B9394402E5D7C58B6389D26B /* Round6.json in Resources */,
+				2F3215A6261395957BF1341D /* Round7.json in Resources */,
+				061222A44331F2EF6586D7BC /* Round8.json in Resources */,
+				BBCF3778559C23D8D82A89DA /* Round9.json in Resources */,
+				668D012C5EC59203C169F3E9 /* Roundex_frontfire.json in Resources */,
+				9B9EDAF1EE89DBFFC2C56642 /* ScenceStart.png in Resources */,
+				0F3941C0F799A0038AAB0BD6 /* blast.plist in Resources */,
+				36DF449E9140ABFA926C3368 /* blast.png in Resources */,
+				91F7C9984D15BC7867153DC9 /* bonus.wav in Resources */,
+				94418AC3F94CB98CA633421E /* brickhit.wav in Resources */,
+				95C027E932458EC4B92FCEE3 /* btn_back_normal.png in Resources */,
+				BEFD7E42F55461BD78A60E98 /* btn_back_press.png in Resources */,
+				1D6249346C3ADC14C77E7AED /* eexplosion.wav in Resources */,
+				49236D17D936AF3ED61E76A0 /* fexplosion.wav in Resources */,
+				2606C1AD2958091DCFB3979B /* gameover.wav in Resources */,
+				52A2BC76D87F11F9A53D6914 /* ice.wav in Resources */,
+				62C1F6A4250CA3C83F038D98 /* item.plist in Resources */,
+				5F5D3A11249B2870BDCD1D75 /* item.png in Resources */,
+				C579C3ED246930FB73D7F688 /* landform.png in Resources */,
+				FAE00DFF4CA19E70A93CC43C /* levelstarting.wav in Resources */,
+				ADE947057E052AD72DCF2F53 /* life.wav in Resources */,
+				EB9B499FDC02C35437D09C88 /* moving.wav in Resources */,
+				14BD104FB7BF841745973446 /* nmoving.wav in Resources */,
+				70079E80AC9C20FBBFC75C7B /* over.png in Resources */,
+				6DD2CBF3E85228FC536E8245 /* pause.wav in Resources */,
+				630BFA89B4DE68B19E9A3C84 /* playgameClose.png in Resources */,
+				72A152D25D084DB12AAE0C86 /* playgameNormal.png in Resources */,
+				F2E50D3BA144E30D16E56FC6 /* shieldhit.wav in Resources */,
+				3461241693BFAACF10214EA5 /* shoot.wav in Resources */,
+				B50B6E011C2FD628AD6B3CBB /* steelhit.wav in Resources */,
+				D028EC1270B8CE29064ECE4C /* tank.plist in Resources */,
+				1871ED17E2E1A1B832B8D34E /* tank.png in Resources */,
+				105142924416745674D67B92 /* tbonushit.wav in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

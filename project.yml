@@ -10,6 +10,59 @@ targets:
     deploymentTarget: "14.0"
     sources:
       - path: ClassicTank/Sources
+      - path: ClassicTank/Resources/Black.png
+      - path: ClassicTank/Resources/Round1.json
+      - path: ClassicTank/Resources/Round10.json
+      - path: ClassicTank/Resources/Round11.json
+      - path: ClassicTank/Resources/Round12.json
+      - path: ClassicTank/Resources/Round13.json
+      - path: ClassicTank/Resources/Round14.json
+      - path: ClassicTank/Resources/Round15.json
+      - path: ClassicTank/Resources/Round16.json
+      - path: ClassicTank/Resources/Round17.json
+      - path: ClassicTank/Resources/Round18.json
+      - path: ClassicTank/Resources/Round19.json
+      - path: ClassicTank/Resources/Round2.json
+      - path: ClassicTank/Resources/Round20.json
+      - path: ClassicTank/Resources/Round20_ff.json
+      - path: ClassicTank/Resources/Round20_round.json
+      - path: ClassicTank/Resources/Round20_true.json
+      - path: ClassicTank/Resources/Round3.json
+      - path: ClassicTank/Resources/Round4.json
+      - path: ClassicTank/Resources/Round5.json
+      - path: ClassicTank/Resources/Round6.json
+      - path: ClassicTank/Resources/Round7.json
+      - path: ClassicTank/Resources/Round8.json
+      - path: ClassicTank/Resources/Round9.json
+      - path: ClassicTank/Resources/Roundex_frontfire.json
+      - path: ClassicTank/Resources/ScenceStart.png
+      - path: ClassicTank/Resources/blast.plist
+      - path: ClassicTank/Resources/blast.png
+      - path: ClassicTank/Resources/bonus.wav
+      - path: ClassicTank/Resources/brickhit.wav
+      - path: ClassicTank/Resources/btn_back_normal.png
+      - path: ClassicTank/Resources/btn_back_press.png
+      - path: ClassicTank/Resources/eexplosion.wav
+      - path: ClassicTank/Resources/fexplosion.wav
+      - path: ClassicTank/Resources/gameover.wav
+      - path: ClassicTank/Resources/ice.wav
+      - path: ClassicTank/Resources/item.plist
+      - path: ClassicTank/Resources/item.png
+      - path: ClassicTank/Resources/landform.png
+      - path: ClassicTank/Resources/levelstarting.wav
+      - path: ClassicTank/Resources/life.wav
+      - path: ClassicTank/Resources/moving.wav
+      - path: ClassicTank/Resources/nmoving.wav
+      - path: ClassicTank/Resources/over.png
+      - path: ClassicTank/Resources/pause.wav
+      - path: ClassicTank/Resources/playgameClose.png
+      - path: ClassicTank/Resources/playgameNormal.png
+      - path: ClassicTank/Resources/shieldhit.wav
+      - path: ClassicTank/Resources/shoot.wav
+      - path: ClassicTank/Resources/steelhit.wav
+      - path: ClassicTank/Resources/tank.plist
+      - path: ClassicTank/Resources/tank.png
+      - path: ClassicTank/Resources/tbonushit.wav
     settings:
       INFOPLIST_FILE: ClassicTank/Sources/Info.plist
       PRODUCT_BUNDLE_IDENTIFIER: com.classic.tank
