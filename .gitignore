@@ -1,0 +1,11 @@
+# Cocos Creator 临时与本地缓存
+/library/
+/local/
+/temp/
+
+# iOS / Xcode 编译及个人配置缓存
+Build/
+build/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/
+.DS_Store

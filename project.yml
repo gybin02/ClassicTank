@@ -1,0 +1,20 @@
+name: ClassicTank
+options:
+  bundleIdPrefix: com.classic.tank
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  ClassicTank:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: ClassicTank/Sources
+    settings:
+      INFOPLIST_FILE: ClassicTank/Sources/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: com.classic.tank
+      MARKETING_VERSION: "1.0"
+      CURRENT_PROJECT_VERSION: "1"
+      IPHONEOS_DEPLOYMENT_TARGET: "14.0"
+      TARGETED_DEVICE_FAMILY: "1,2" # 支持 iPhone 和 iPad
+      SUPPORTED_INTERFACE_ORIENTATIONS: UIInterfaceOrientationPortrait # 竖屏运行

@@ -1,0 +1,542 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0338C6738CB91D359E4444FD /* playgameNormal.png in Resources */ = {isa = PBXBuildFile; fileRef = 6CFF38D7AAF839DDEF426D8E /* playgameNormal.png */; };
+		0BF10D889A24A7E9479917AF /* Black.png in Resources */ = {isa = PBXBuildFile; fileRef = 948D25B6021C845734A06EBC /* Black.png */; };
+		0DFF1579040B02B8FF1402E1 /* tbonushit.wav in Resources */ = {isa = PBXBuildFile; fileRef = C73ED2543F9C3A97A6F94A94 /* tbonushit.wav */; };
+		0ECA945A3D76C80CAEB08FF1 /* shieldhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = E8F6796FB0E198080FE7BE9B /* shieldhit.wav */; };
+		166162C0245F8E53126BBFB0 /* Round3.json in Resources */ = {isa = PBXBuildFile; fileRef = 4B0CD180FCB10EAF488C28D9 /* Round3.json */; };
+		19669AA23CCFED6A13BBC6D3 /* Round8.json in Resources */ = {isa = PBXBuildFile; fileRef = 630DF9D64DABF2393E8BED33 /* Round8.json */; };
+		1B2FE3DCB28D24F7D5B8E328 /* levelstarting.wav in Resources */ = {isa = PBXBuildFile; fileRef = C982931DCBCC58DF49549FBC /* levelstarting.wav */; };
+		1E048B9A9A42EEF3383B9EF3 /* eexplosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = 13459A941D539215B8E5E2DE /* eexplosion.wav */; };
+		1F6F4A796FA6F01FF0B44631 /* Round1.json in Resources */ = {isa = PBXBuildFile; fileRef = 2DD05BAFC8B1E0E414CB4F9A /* Round1.json */; };
+		1FAEF4CA4D680AA8E78DAFB6 /* landform.png in Resources */ = {isa = PBXBuildFile; fileRef = 26B4C5D11E32D3C8B7349DC5 /* landform.png */; };
+		21D201DD26F8F562C3BB3B4B /* Round20.json in Resources */ = {isa = PBXBuildFile; fileRef = E0C6C578D35C51172E608ABE /* Round20.json */; };
+		228142C2CA93841B396060E4 /* moving.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4E19382773FF51DD60C2AF93 /* moving.wav */; };
+		25AF451854E336F0048FD057 /* gameover.wav in Resources */ = {isa = PBXBuildFile; fileRef = D5AFE4F56F9232B39BF61289 /* gameover.wav */; };
+		26E23F6D50987219DC0FE03F /* btn_back_press.png in Resources */ = {isa = PBXBuildFile; fileRef = D6BEA5E6614366658EE3E368 /* btn_back_press.png */; };
+		32B832CD0592FFAD6F0FB256 /* Round16.json in Resources */ = {isa = PBXBuildFile; fileRef = E78EDC93B88E460B1C915061 /* Round16.json */; };
+		3786E1475D1B5DA2073CF76C /* Round11.json in Resources */ = {isa = PBXBuildFile; fileRef = 26EDF1F59DDC8D0182292DD0 /* Round11.json */; };
+		38CCCFF1191C246EC6AFD2C5 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D017D565877DC41055CAF79 /* GameScene.swift */; };
+		3A537A0718D38CA1DE11D6E4 /* Round15.json in Resources */ = {isa = PBXBuildFile; fileRef = 0C2A667428E3A2B430997B28 /* Round15.json */; };
+		3D701C09C6BF4955E63B0027 /* item.plist in Resources */ = {isa = PBXBuildFile; fileRef = B5B9DC29FF4A3711C5A071CB /* item.plist */; };
+		447F9247922FB3D843186743 /* fexplosion.wav in Resources */ = {isa = PBXBuildFile; fileRef = A7ECF9EBF34392818F145885 /* fexplosion.wav */; };
+		4D5BC2B3A288B55A090E0C27 /* Round14.json in Resources */ = {isa = PBXBuildFile; fileRef = 6B7B25FF2313BF8D25AAEA22 /* Round14.json */; };
+		4F56A0F454D16BC36CE5C355 /* Round12.json in Resources */ = {isa = PBXBuildFile; fileRef = A7ECEE547C6005D9D2F4271D /* Round12.json */; };
+		5710CAEC5B4A7F8E36E3374E /* GameMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6963F6A782AD8F3B681A944F /* GameMap.swift */; };
+		580F32695DAF301148D92678 /* Round20_true.json in Resources */ = {isa = PBXBuildFile; fileRef = 80638AA091AFB849932DD93D /* Round20_true.json */; };
+		5A403C89A66F40B2266268E3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46940C64FB24D31AB6466824 /* AppDelegate.swift */; };
+		62B903E36C85AE6C6A7DE2B5 /* PlayerTankNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 110362CE280B577E24722837 /* PlayerTankNode.swift */; };
+		64A886571943D712DFF9A1FA /* tank.png in Resources */ = {isa = PBXBuildFile; fileRef = B16488974FEA7BD5678DDDE4 /* tank.png */; };
+		665E4EBDE2B5CD3BBA12E1B3 /* TextureAtlasReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A068F0271B807E8AACD14011 /* TextureAtlasReader.swift */; };
+		669B8A1CACB1BA2B48BACD3C /* shoot.wav in Resources */ = {isa = PBXBuildFile; fileRef = 56EE6F324AFCB351A18827C2 /* shoot.wav */; };
+		70208C1183402E4769B461D9 /* tank.plist in Resources */ = {isa = PBXBuildFile; fileRef = C34383D4050DDE62E3B345D5 /* tank.plist */; };
+		7440167FC1E971C406006CC9 /* Round10.json in Resources */ = {isa = PBXBuildFile; fileRef = 3F595553B79859DFF662E13C /* Round10.json */; };
+		77705629FC7C775411B680BD /* bonus.wav in Resources */ = {isa = PBXBuildFile; fileRef = 51930188B606359F7AA66682 /* bonus.wav */; };
+		7DED038BD301909F890EB9A1 /* nmoving.wav in Resources */ = {isa = PBXBuildFile; fileRef = 088C46FEF55D574941184A51 /* nmoving.wav */; };
+		7F2C0C68178F20ABA55087AD /* over.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D5B2A19A70B48E10CD1BF9F /* over.png */; };
+		80EEDAAA71B8E6E7EE3C9D12 /* btn_back_normal.png in Resources */ = {isa = PBXBuildFile; fileRef = 2F117AA8AE01AA12312D59A1 /* btn_back_normal.png */; };
+		830EDFD2C96C2A34728591B5 /* steelhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6CA56D42C3CBB5F86C755EDC /* steelhit.wav */; };
+		83291412B465E35A28EF45EA /* Round6.json in Resources */ = {isa = PBXBuildFile; fileRef = F93653EA4F984C54E6E89931 /* Round6.json */; };
+		85567819FC70E19487C5F269 /* blast.png in Resources */ = {isa = PBXBuildFile; fileRef = 6E6B7354A031A9D715B30ECA /* blast.png */; };
+		8ECD21B60E9D53FD665AF1D7 /* Round7.json in Resources */ = {isa = PBXBuildFile; fileRef = 37DACBE5DA81192DB4AE6FAF /* Round7.json */; };
+		97A9E8198A453717C99533B3 /* brickhit.wav in Resources */ = {isa = PBXBuildFile; fileRef = F69828E7833D3AF480365CAE /* brickhit.wav */; };
+		9F7B5671D73799510C8706B5 /* Round13.json in Resources */ = {isa = PBXBuildFile; fileRef = 2AF19E0090F824903DEA8EC0 /* Round13.json */; };
+		A700B3E9DE396064657B66F3 /* Round18.json in Resources */ = {isa = PBXBuildFile; fileRef = 62B9D1D2E87BD0E1AFDD7F8E /* Round18.json */; };
+		A8993F60A2DF61704FAE3FE3 /* blast.plist in Resources */ = {isa = PBXBuildFile; fileRef = 6A4CD9EABE3E41687FB0E1A2 /* blast.plist */; };
+		A929A88735B5A35DD8B365E0 /* TankNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF030BB0FF0A5CE6B35FAB5B /* TankNode.swift */; };
+		A9751AC945E848A424E151D2 /* EnemyTankNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51ECA9AD940E1961D3BBF56 /* EnemyTankNode.swift */; };
+		AE97EC2A8E156B8DD1C8DCCE /* BulletNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47563A606E76182C8955FC7A /* BulletNode.swift */; };
+		B04919B0C87B2707F1591D7D /* Round2.json in Resources */ = {isa = PBXBuildFile; fileRef = 5CBA93C355EDAF4FF1D544AD /* Round2.json */; };
+		B4025F4ECEE693D670EFA000 /* Round20_round.json in Resources */ = {isa = PBXBuildFile; fileRef = 10ED8094DF8A326B791C8DDB /* Round20_round.json */; };
+		B58C1B394510E1C63B0C070F /* playgameClose.png in Resources */ = {isa = PBXBuildFile; fileRef = 2E8B6CFBFD608A5F1AA917AD /* playgameClose.png */; };
+		C56084A2E23A5D2A66D72AC6 /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57A25853442A391061B41F4 /* GameViewController.swift */; };
+		CB1E70D49BFDD23839BA6478 /* Roundex_frontfire.json in Resources */ = {isa = PBXBuildFile; fileRef = 525EF8163D29F6803199ADC0 /* Roundex_frontfire.json */; };
+		D7612BABE42ADBB2E3B12851 /* Round5.json in Resources */ = {isa = PBXBuildFile; fileRef = 0FA0DE26877EFE0A4C017BE8 /* Round5.json */; };
+		DE8BE2ED9FA93E534A30B4B9 /* Round17.json in Resources */ = {isa = PBXBuildFile; fileRef = EC77ED35D251486613947810 /* Round17.json */; };
+		E0ACB483E851FE883FC59544 /* ice.wav in Resources */ = {isa = PBXBuildFile; fileRef = E5038EC482AC4A9374363433 /* ice.wav */; };
+		E1729C602EF15FAA5825EF5B /* life.wav in Resources */ = {isa = PBXBuildFile; fileRef = B1240ABA1C3DC7154E456144 /* life.wav */; };
+		E1DB545D2147EA0568711E46 /* Round4.json in Resources */ = {isa = PBXBuildFile; fileRef = AE31405ABC6EB0B8A8C54CB3 /* Round4.json */; };
+		E3DEBFC389450F751919E97F /* Round19.json in Resources */ = {isa = PBXBuildFile; fileRef = C7D17F96930086C56BFF9846 /* Round19.json */; };
+		E4F009D8F7443B0BF44357FB /* item.png in Resources */ = {isa = PBXBuildFile; fileRef = 5EA4066320D94C089193D810 /* item.png */; };
+		EBF7A4E78F78FF923E609268 /* pause.wav in Resources */ = {isa = PBXBuildFile; fileRef = F36F24F7000D5511DEC34F43 /* pause.wav */; };
+		F1235D515DB7DE352C4D6E5A /* Round20_ff.json in Resources */ = {isa = PBXBuildFile; fileRef = D5362E6A97A91C739DDB0B5D /* Round20_ff.json */; };
+		F1EF6BACBB331ADCD16A4330 /* ScenceStart.png in Resources */ = {isa = PBXBuildFile; fileRef = 506ADA20886D152630E5CE0D /* ScenceStart.png */; };
+		F62A709C49B563934E1CA8D0 /* Round9.json in Resources */ = {isa = PBXBuildFile; fileRef = FC312D978C462B4FAC425F8F /* Round9.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		088C46FEF55D574941184A51 /* nmoving.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = nmoving.wav; sourceTree = "<group>"; };
+		0C2A667428E3A2B430997B28 /* Round15.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round15.json; sourceTree = "<group>"; };
+		0FA0DE26877EFE0A4C017BE8 /* Round5.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round5.json; sourceTree = "<group>"; };
+		10ED8094DF8A326B791C8DDB /* Round20_round.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_round.json; sourceTree = "<group>"; };
+		110362CE280B577E24722837 /* PlayerTankNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerTankNode.swift; sourceTree = "<group>"; };
+		13459A941D539215B8E5E2DE /* eexplosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = eexplosion.wav; sourceTree = "<group>"; };
+		26B4C5D11E32D3C8B7349DC5 /* landform.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = landform.png; sourceTree = "<group>"; };
+		26EDF1F59DDC8D0182292DD0 /* Round11.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round11.json; sourceTree = "<group>"; };
+		2AF19E0090F824903DEA8EC0 /* Round13.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round13.json; sourceTree = "<group>"; };
+		2DD05BAFC8B1E0E414CB4F9A /* Round1.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round1.json; sourceTree = "<group>"; };
+		2E8B6CFBFD608A5F1AA917AD /* playgameClose.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = playgameClose.png; sourceTree = "<group>"; };
+		2F117AA8AE01AA12312D59A1 /* btn_back_normal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_back_normal.png; sourceTree = "<group>"; };
+		37DACBE5DA81192DB4AE6FAF /* Round7.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round7.json; sourceTree = "<group>"; };
+		3F595553B79859DFF662E13C /* Round10.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round10.json; sourceTree = "<group>"; };
+		46940C64FB24D31AB6466824 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		47563A606E76182C8955FC7A /* BulletNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BulletNode.swift; sourceTree = "<group>"; };
+		4B0CD180FCB10EAF488C28D9 /* Round3.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round3.json; sourceTree = "<group>"; };
+		4E19382773FF51DD60C2AF93 /* moving.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = moving.wav; sourceTree = "<group>"; };
+		506ADA20886D152630E5CE0D /* ScenceStart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ScenceStart.png; sourceTree = "<group>"; };
+		51930188B606359F7AA66682 /* bonus.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = bonus.wav; sourceTree = "<group>"; };
+		525EF8163D29F6803199ADC0 /* Roundex_frontfire.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Roundex_frontfire.json; sourceTree = "<group>"; };
+		56EE6F324AFCB351A18827C2 /* shoot.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shoot.wav; sourceTree = "<group>"; };
+		5CBA93C355EDAF4FF1D544AD /* Round2.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round2.json; sourceTree = "<group>"; };
+		5EA4066320D94C089193D810 /* item.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = item.png; sourceTree = "<group>"; };
+		62B9D1D2E87BD0E1AFDD7F8E /* Round18.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round18.json; sourceTree = "<group>"; };
+		630DF9D64DABF2393E8BED33 /* Round8.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round8.json; sourceTree = "<group>"; };
+		6963F6A782AD8F3B681A944F /* GameMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameMap.swift; sourceTree = "<group>"; };
+		6A4CD9EABE3E41687FB0E1A2 /* blast.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = blast.plist; sourceTree = "<group>"; };
+		6B7B25FF2313BF8D25AAEA22 /* Round14.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round14.json; sourceTree = "<group>"; };
+		6CA56D42C3CBB5F86C755EDC /* steelhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = steelhit.wav; sourceTree = "<group>"; };
+		6CFF38D7AAF839DDEF426D8E /* playgameNormal.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = playgameNormal.png; sourceTree = "<group>"; };
+		6E6B7354A031A9D715B30ECA /* blast.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = blast.png; sourceTree = "<group>"; };
+		80638AA091AFB849932DD93D /* Round20_true.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_true.json; sourceTree = "<group>"; };
+		8D5B2A19A70B48E10CD1BF9F /* over.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = over.png; sourceTree = "<group>"; };
+		948D25B6021C845734A06EBC /* Black.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Black.png; sourceTree = "<group>"; };
+		9D017D565877DC41055CAF79 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		A001A139FDBBB296A26269AB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A068F0271B807E8AACD14011 /* TextureAtlasReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextureAtlasReader.swift; sourceTree = "<group>"; };
+		A57A25853442A391061B41F4 /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		A7ECEE547C6005D9D2F4271D /* Round12.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round12.json; sourceTree = "<group>"; };
+		A7ECF9EBF34392818F145885 /* fexplosion.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = fexplosion.wav; sourceTree = "<group>"; };
+		AE31405ABC6EB0B8A8C54CB3 /* Round4.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round4.json; sourceTree = "<group>"; };
+		B1240ABA1C3DC7154E456144 /* life.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = life.wav; sourceTree = "<group>"; };
+		B16488974FEA7BD5678DDDE4 /* tank.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = tank.png; sourceTree = "<group>"; };
+		B5B9DC29FF4A3711C5A071CB /* item.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = item.plist; sourceTree = "<group>"; };
+		C34383D4050DDE62E3B345D5 /* tank.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = tank.plist; sourceTree = "<group>"; };
+		C51ECA9AD940E1961D3BBF56 /* EnemyTankNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnemyTankNode.swift; sourceTree = "<group>"; };
+		C73ED2543F9C3A97A6F94A94 /* tbonushit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = tbonushit.wav; sourceTree = "<group>"; };
+		C7D17F96930086C56BFF9846 /* Round19.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round19.json; sourceTree = "<group>"; };
+		C982931DCBCC58DF49549FBC /* levelstarting.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = levelstarting.wav; sourceTree = "<group>"; };
+		CF030BB0FF0A5CE6B35FAB5B /* TankNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TankNode.swift; sourceTree = "<group>"; };
+		D5362E6A97A91C739DDB0B5D /* Round20_ff.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20_ff.json; sourceTree = "<group>"; };
+		D5AFE4F56F9232B39BF61289 /* gameover.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = gameover.wav; sourceTree = "<group>"; };
+		D6BEA5E6614366658EE3E368 /* btn_back_press.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = btn_back_press.png; sourceTree = "<group>"; };
+		E0C6C578D35C51172E608ABE /* Round20.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round20.json; sourceTree = "<group>"; };
+		E301DECE5A65F8D5CA7B07F8 /* ClassicTank.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ClassicTank.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5038EC482AC4A9374363433 /* ice.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = ice.wav; sourceTree = "<group>"; };
+		E78EDC93B88E460B1C915061 /* Round16.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round16.json; sourceTree = "<group>"; };
+		E8F6796FB0E198080FE7BE9B /* shieldhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = shieldhit.wav; sourceTree = "<group>"; };
+		EC77ED35D251486613947810 /* Round17.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round17.json; sourceTree = "<group>"; };
+		F36F24F7000D5511DEC34F43 /* pause.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = pause.wav; sourceTree = "<group>"; };
+		F69828E7833D3AF480365CAE /* brickhit.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = brickhit.wav; sourceTree = "<group>"; };
+		F93653EA4F984C54E6E89931 /* Round6.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round6.json; sourceTree = "<group>"; };
+		FC312D978C462B4FAC425F8F /* Round9.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Round9.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A3880C31736B066A064248E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				46940C64FB24D31AB6466824 /* AppDelegate.swift */,
+				948D25B6021C845734A06EBC /* Black.png */,
+				6A4CD9EABE3E41687FB0E1A2 /* blast.plist */,
+				6E6B7354A031A9D715B30ECA /* blast.png */,
+				51930188B606359F7AA66682 /* bonus.wav */,
+				F69828E7833D3AF480365CAE /* brickhit.wav */,
+				2F117AA8AE01AA12312D59A1 /* btn_back_normal.png */,
+				D6BEA5E6614366658EE3E368 /* btn_back_press.png */,
+				47563A606E76182C8955FC7A /* BulletNode.swift */,
+				13459A941D539215B8E5E2DE /* eexplosion.wav */,
+				C51ECA9AD940E1961D3BBF56 /* EnemyTankNode.swift */,
+				A7ECF9EBF34392818F145885 /* fexplosion.wav */,
+				6963F6A782AD8F3B681A944F /* GameMap.swift */,
+				D5AFE4F56F9232B39BF61289 /* gameover.wav */,
+				9D017D565877DC41055CAF79 /* GameScene.swift */,
+				A57A25853442A391061B41F4 /* GameViewController.swift */,
+				E5038EC482AC4A9374363433 /* ice.wav */,
+				A001A139FDBBB296A26269AB /* Info.plist */,
+				B5B9DC29FF4A3711C5A071CB /* item.plist */,
+				5EA4066320D94C089193D810 /* item.png */,
+				26B4C5D11E32D3C8B7349DC5 /* landform.png */,
+				C982931DCBCC58DF49549FBC /* levelstarting.wav */,
+				B1240ABA1C3DC7154E456144 /* life.wav */,
+				4E19382773FF51DD60C2AF93 /* moving.wav */,
+				088C46FEF55D574941184A51 /* nmoving.wav */,
+				8D5B2A19A70B48E10CD1BF9F /* over.png */,
+				F36F24F7000D5511DEC34F43 /* pause.wav */,
+				110362CE280B577E24722837 /* PlayerTankNode.swift */,
+				2E8B6CFBFD608A5F1AA917AD /* playgameClose.png */,
+				6CFF38D7AAF839DDEF426D8E /* playgameNormal.png */,
+				2DD05BAFC8B1E0E414CB4F9A /* Round1.json */,
+				5CBA93C355EDAF4FF1D544AD /* Round2.json */,
+				4B0CD180FCB10EAF488C28D9 /* Round3.json */,
+				AE31405ABC6EB0B8A8C54CB3 /* Round4.json */,
+				0FA0DE26877EFE0A4C017BE8 /* Round5.json */,
+				F93653EA4F984C54E6E89931 /* Round6.json */,
+				37DACBE5DA81192DB4AE6FAF /* Round7.json */,
+				630DF9D64DABF2393E8BED33 /* Round8.json */,
+				FC312D978C462B4FAC425F8F /* Round9.json */,
+				3F595553B79859DFF662E13C /* Round10.json */,
+				26EDF1F59DDC8D0182292DD0 /* Round11.json */,
+				A7ECEE547C6005D9D2F4271D /* Round12.json */,
+				2AF19E0090F824903DEA8EC0 /* Round13.json */,
+				6B7B25FF2313BF8D25AAEA22 /* Round14.json */,
+				0C2A667428E3A2B430997B28 /* Round15.json */,
+				E78EDC93B88E460B1C915061 /* Round16.json */,
+				EC77ED35D251486613947810 /* Round17.json */,
+				62B9D1D2E87BD0E1AFDD7F8E /* Round18.json */,
+				C7D17F96930086C56BFF9846 /* Round19.json */,
+				D5362E6A97A91C739DDB0B5D /* Round20_ff.json */,
+				10ED8094DF8A326B791C8DDB /* Round20_round.json */,
+				80638AA091AFB849932DD93D /* Round20_true.json */,
+				E0C6C578D35C51172E608ABE /* Round20.json */,
+				525EF8163D29F6803199ADC0 /* Roundex_frontfire.json */,
+				506ADA20886D152630E5CE0D /* ScenceStart.png */,
+				E8F6796FB0E198080FE7BE9B /* shieldhit.wav */,
+				56EE6F324AFCB351A18827C2 /* shoot.wav */,
+				6CA56D42C3CBB5F86C755EDC /* steelhit.wav */,
+				C34383D4050DDE62E3B345D5 /* tank.plist */,
+				B16488974FEA7BD5678DDDE4 /* tank.png */,
+				CF030BB0FF0A5CE6B35FAB5B /* TankNode.swift */,
+				C73ED2543F9C3A97A6F94A94 /* tbonushit.wav */,
+				A068F0271B807E8AACD14011 /* TextureAtlasReader.swift */,
+			);
+			name = Sources;
+			path = ClassicTank/Sources;
+			sourceTree = "<group>";
+		};
+		ACBCFB5C20339FAF4EB1B8E7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E301DECE5A65F8D5CA7B07F8 /* ClassicTank.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B6919958B1E7A060FA888037 = {
+			isa = PBXGroup;
+			children = (
+				0A3880C31736B066A064248E /* Sources */,
+				ACBCFB5C20339FAF4EB1B8E7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E2638656987D2816AB60E3A /* ClassicTank */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DAC4A72EB1632C3325DE9BA /* Build configuration list for PBXNativeTarget "ClassicTank" */;
+			buildPhases = (
+				126F5963FC2EE0A40C38B3AD /* Sources */,
+				9EEF91F576D5B94E2A525A21 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClassicTank;
+			productName = ClassicTank;
+			productReference = E301DECE5A65F8D5CA7B07F8 /* ClassicTank.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D508826C5D0C0C47F9EE2094 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 06B710C4E655293450EF3541 /* Build configuration list for PBXProject "ClassicTank" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B6919958B1E7A060FA888037;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E2638656987D2816AB60E3A /* ClassicTank */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9EEF91F576D5B94E2A525A21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BF10D889A24A7E9479917AF /* Black.png in Resources */,
+				1F6F4A796FA6F01FF0B44631 /* Round1.json in Resources */,
+				7440167FC1E971C406006CC9 /* Round10.json in Resources */,
+				3786E1475D1B5DA2073CF76C /* Round11.json in Resources */,
+				4F56A0F454D16BC36CE5C355 /* Round12.json in Resources */,
+				9F7B5671D73799510C8706B5 /* Round13.json in Resources */,
+				4D5BC2B3A288B55A090E0C27 /* Round14.json in Resources */,
+				3A537A0718D38CA1DE11D6E4 /* Round15.json in Resources */,
+				32B832CD0592FFAD6F0FB256 /* Round16.json in Resources */,
+				DE8BE2ED9FA93E534A30B4B9 /* Round17.json in Resources */,
+				A700B3E9DE396064657B66F3 /* Round18.json in Resources */,
+				E3DEBFC389450F751919E97F /* Round19.json in Resources */,
+				B04919B0C87B2707F1591D7D /* Round2.json in Resources */,
+				21D201DD26F8F562C3BB3B4B /* Round20.json in Resources */,
+				F1235D515DB7DE352C4D6E5A /* Round20_ff.json in Resources */,
+				B4025F4ECEE693D670EFA000 /* Round20_round.json in Resources */,
+				580F32695DAF301148D92678 /* Round20_true.json in Resources */,
+				166162C0245F8E53126BBFB0 /* Round3.json in Resources */,
+				E1DB545D2147EA0568711E46 /* Round4.json in Resources */,
+				D7612BABE42ADBB2E3B12851 /* Round5.json in Resources */,
+				83291412B465E35A28EF45EA /* Round6.json in Resources */,
+				8ECD21B60E9D53FD665AF1D7 /* Round7.json in Resources */,
+				19669AA23CCFED6A13BBC6D3 /* Round8.json in Resources */,
+				F62A709C49B563934E1CA8D0 /* Round9.json in Resources */,
+				CB1E70D49BFDD23839BA6478 /* Roundex_frontfire.json in Resources */,
+				F1EF6BACBB331ADCD16A4330 /* ScenceStart.png in Resources */,
+				A8993F60A2DF61704FAE3FE3 /* blast.plist in Resources */,
+				85567819FC70E19487C5F269 /* blast.png in Resources */,
+				77705629FC7C775411B680BD /* bonus.wav in Resources */,
+				97A9E8198A453717C99533B3 /* brickhit.wav in Resources */,
+				80EEDAAA71B8E6E7EE3C9D12 /* btn_back_normal.png in Resources */,
+				26E23F6D50987219DC0FE03F /* btn_back_press.png in Resources */,
+				1E048B9A9A42EEF3383B9EF3 /* eexplosion.wav in Resources */,
+				447F9247922FB3D843186743 /* fexplosion.wav in Resources */,
+				25AF451854E336F0048FD057 /* gameover.wav in Resources */,
+				E0ACB483E851FE883FC59544 /* ice.wav in Resources */,
+				3D701C09C6BF4955E63B0027 /* item.plist in Resources */,
+				E4F009D8F7443B0BF44357FB /* item.png in Resources */,
+				1FAEF4CA4D680AA8E78DAFB6 /* landform.png in Resources */,
+				1B2FE3DCB28D24F7D5B8E328 /* levelstarting.wav in Resources */,
+				E1729C602EF15FAA5825EF5B /* life.wav in Resources */,
+				228142C2CA93841B396060E4 /* moving.wav in Resources */,
+				7DED038BD301909F890EB9A1 /* nmoving.wav in Resources */,
+				7F2C0C68178F20ABA55087AD /* over.png in Resources */,
+				EBF7A4E78F78FF923E609268 /* pause.wav in Resources */,
+				B58C1B394510E1C63B0C070F /* playgameClose.png in Resources */,
+				0338C6738CB91D359E4444FD /* playgameNormal.png in Resources */,
+				0ECA945A3D76C80CAEB08FF1 /* shieldhit.wav in Resources */,
+				669B8A1CACB1BA2B48BACD3C /* shoot.wav in Resources */,
+				830EDFD2C96C2A34728591B5 /* steelhit.wav in Resources */,
+				70208C1183402E4769B461D9 /* tank.plist in Resources */,
+				64A886571943D712DFF9A1FA /* tank.png in Resources */,
+				0DFF1579040B02B8FF1402E1 /* tbonushit.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		126F5963FC2EE0A40C38B3AD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A403C89A66F40B2266268E3 /* AppDelegate.swift in Sources */,
+				AE97EC2A8E156B8DD1C8DCCE /* BulletNode.swift in Sources */,
+				A9751AC945E848A424E151D2 /* EnemyTankNode.swift in Sources */,
+				5710CAEC5B4A7F8E36E3374E /* GameMap.swift in Sources */,
+				38CCCFF1191C246EC6AFD2C5 /* GameScene.swift in Sources */,
+				C56084A2E23A5D2A66D72AC6 /* GameViewController.swift in Sources */,
+				62B903E36C85AE6C6A7DE2B5 /* PlayerTankNode.swift in Sources */,
+				A929A88735B5A35DD8B365E0 /* TankNode.swift in Sources */,
+				665E4EBDE2B5CD3BBA12E1B3 /* TextureAtlasReader.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		35E080FD1A7EFD694E3A2353 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4232FEE74369BE9841B05780 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ClassicTank/Sources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classic.tank;
+				SDKROOT = iphoneos;
+				SUPPORTED_INTERFACE_ORIENTATIONS = UIInterfaceOrientationPortrait;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A15A39A7304CAFA64065A0B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D1013FCF6EB90415D7A922F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ClassicTank/Sources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.classic.tank;
+				SDKROOT = iphoneos;
+				SUPPORTED_INTERFACE_ORIENTATIONS = UIInterfaceOrientationPortrait;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		06B710C4E655293450EF3541 /* Build configuration list for PBXProject "ClassicTank" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35E080FD1A7EFD694E3A2353 /* Debug */,
+				A15A39A7304CAFA64065A0B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DAC4A72EB1632C3325DE9BA /* Build configuration list for PBXNativeTarget "ClassicTank" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D1013FCF6EB90415D7A922F2 /* Debug */,
+				4232FEE74369BE9841B05780 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D508826C5D0C0C47F9EE2094 /* Project object */;
+}
